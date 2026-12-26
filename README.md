@@ -1,1 +1,1 @@
-Test commit for GitHub connection
+Test file for OpenCode GitHub connection
